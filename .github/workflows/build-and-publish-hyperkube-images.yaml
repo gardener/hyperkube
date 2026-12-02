@@ -11,11 +11,11 @@ jobs:
       id-token: write
 
     steps:
-      - uses: gardener/cc-utils/.github/actions/oci-auth@00522ef3e8504bc7be46394a239a390f112336f6 # 1.2883.0
+      - uses: gardener/cc-utils/.github/actions/oci-auth@0a7191e4f312b52d67d998ef94a445887aeac0da # 1.2886.0
         with:
           oci-image-reference: europe-docker.pkg.dev/gardener-project/releases/hyperkube
-      - uses: gardener/cc-utils/.github/actions/trusted-checkout@00522ef3e8504bc7be46394a239a390f112336f6 # 1.2883.0
-      - uses: gardener/cc-utils/.github/actions/setup-git-identity@00522ef3e8504bc7be46394a239a390f112336f6 # 1.2883.0
+      - uses: gardener/cc-utils/.github/actions/trusted-checkout@0a7191e4f312b52d67d998ef94a445887aeac0da # 1.2886.0
+      - uses: gardener/cc-utils/.github/actions/setup-git-identity@0a7191e4f312b52d67d998ef94a445887aeac0da # 1.2886.0
       - name: Set up QEMU
         uses: docker/setup-qemu-action@v4.2.0
       - name: Set up Docker Buildx
